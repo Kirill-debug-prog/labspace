@@ -1,0 +1,635 @@
+.experiment-details-page {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    min-width: 0;
+}
+
+.experiment-details-page__top-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.experiment-details-page__back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #64748b;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.experiment-details-page__back-link:hover {
+    color: #4778e8;
+}
+
+.experiment-details-page__actions {
+    display: flex;
+    gap: 9px;
+}
+
+.experiment-details-page__edit-button,
+.experiment-details-page__delete-button,
+.experiment-details-page__primary-button,
+.experiment-details-page__secondary-button,
+.experiment-details-page__danger-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 39px;
+    padding: 0 13px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 150ms ease;
+    white-space: nowrap;
+}
+
+.experiment-details-page__edit-button,
+.experiment-details-page__secondary-button {
+    color: #64748b;
+    border: 1px solid #e8ecf3;
+    background: white;
+}
+
+.experiment-details-page__edit-button:hover,
+.experiment-details-page__secondary-button:hover {
+    background: #f5f7fb;
+}
+
+.experiment-details-page__delete-button {
+    color: #c04444;
+    border: 1px solid #f5d6d6;
+    background: #fffafa;
+}
+
+.experiment-details-page__delete-button:hover {
+    background: #fff0ef;
+}
+
+.experiment-details-page__primary-button {
+    color: white;
+    border: none;
+    background: #4778e8;
+}
+
+.experiment-details-page__primary-button:hover:not(:disabled) {
+    background: #3869d5;
+}
+
+.experiment-details-page__danger-button {
+    color: white;
+    border: none;
+    background: #d04444;
+}
+
+.experiment-details-page__danger-button:hover:not(:disabled) {
+    background: #b83232;
+}
+
+.experiment-details-page__primary-button:disabled,
+.experiment-details-page__secondary-button:disabled,
+.experiment-details-page__danger-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Experiment information */
+
+.experiment-details-page__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 26px;
+    border: 1px solid #e8ecf3;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 6px rgba(27, 38, 57, 0.025);
+}
+
+.experiment-details-page__heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    min-width: 0;
+}
+
+.experiment-details-page__icon {
+    display: grid;
+    place-items: center;
+    width: 49px;
+    height: 49px;
+    flex-shrink: 0;
+    color: #8b68d8;
+    border-radius: 12px;
+    background: #f3edff;
+}
+
+.experiment-details-page__heading-content {
+    min-width: 0;
+}
+
+.experiment-details-page__eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    color: #8b97aa;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.experiment-details-page__heading h2 {
+    overflow-wrap: anywhere;
+    margin: 0;
+    color: #1b2639;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.experiment-details-page__heading p {
+    max-width: 650px;
+    margin: 9px 0 14px;
+    color: #8994a6;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.experiment-details-page__status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 10px;
+    font-size: 10px;
+    font-weight: 600;
+    border-radius: 7px;
+    white-space: nowrap;
+}
+
+.experiment-details-page__status-badge--draft {
+    color: #64748b;
+    background: #f0f2f5;
+}
+
+.experiment-details-page__status-badge--queued {
+    color: #a16c20;
+    background: #fff4df;
+}
+
+.experiment-details-page__status-badge--running {
+    color: #376bc3;
+    background: #eaf1ff;
+}
+
+.experiment-details-page__status-badge--completed {
+    color: #22865e;
+    background: #e8f8f1;
+}
+
+.experiment-details-page__status-badge--failed {
+    color: #b42318;
+    background: #fef0ef;
+}
+
+.experiment-details-page__project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    min-height: 38px;
+    padding: 0 12px;
+    color: #4778e8;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #e5ecff;
+    border-radius: 8px;
+    background: #f8faff;
+}
+
+.experiment-details-page__project-link:hover {
+    background: #edf2ff;
+}
+
+/* Metadata */
+
+.experiment-details-page__metadata-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.experiment-details-page__metadata-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid #e8ecf3;
+    border-radius: 11px;
+    background: white;
+}
+
+.experiment-details-page__metadata-icon {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    color: #4778e8;
+    border-radius: 10px;
+    background: #edf2ff;
+}
+
+.experiment-details-page__metadata-card>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.experiment-details-page__metadata-card>div span {
+    color: #8994a6;
+    font-size: 10px;
+}
+
+.experiment-details-page__metadata-card strong {
+    overflow-wrap: anywhere;
+    color: #344054;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Parameters */
+
+.experiment-details-page__parameters-panel {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #e8ecf3;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 6px rgba(27, 38, 57, 0.025);
+}
+
+.experiment-details-page__panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.experiment-details-page__panel-heading h3 {
+    margin: 0;
+    color: #263248;
+    font-size: 14px;
+}
+
+.experiment-details-page__panel-heading p {
+    margin: 6px 0 0;
+    color: #8994a6;
+    font-size: 10px;
+}
+
+.experiment-details-page__json-badge {
+    padding: 6px 9px;
+    color: #8b68d8;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 6px;
+    background: #f3edff;
+}
+
+.experiment-details-page__json-content {
+    overflow-x: auto;
+    margin: 0;
+    padding: 18px;
+    color: #344054;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 12px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    border: 1px solid #edf0f5;
+    border-radius: 9px;
+    background: #f8faff;
+}
+
+.experiment-details-page__empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 20px;
+    text-align: center;
+    border-top: 1px solid #f0f2f6;
+}
+
+.experiment-details-page__empty-state>svg {
+    color: #8b68d8;
+}
+
+.experiment-details-page__empty-state h4 {
+    margin: 13px 0 0;
+    color: #344054;
+    font-size: 13px;
+}
+
+.experiment-details-page__empty-state p {
+    max-width: 370px;
+    margin: 8px 0 0;
+    color: #8994a6;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* States */
+
+.experiment-details-page__state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    text-align: center;
+    border: 1px solid #e8ecf3;
+    border-radius: 12px;
+    background: white;
+}
+
+.experiment-details-page__state>svg {
+    color: #8b68d8;
+}
+
+.experiment-details-page__state h2 {
+    margin: 15px 0 0;
+    color: #263248;
+    font-size: 17px;
+}
+
+.experiment-details-page__state p {
+    margin: 9px 0 17px;
+    color: #8994a6;
+    font-size: 12px;
+}
+
+.experiment-details-page__state>a {
+    color: #4778e8;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.experiment-details-page__state-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.experiment-details-page__skeleton-header,
+.experiment-details-page__skeleton-content {
+    border-radius: 12px;
+    background: linear-gradient(90deg,
+            #edf0f5 25%,
+            #f6f7f9 50%,
+            #edf0f5 75%);
+    background-size: 200% 100%;
+    animation: skeletonLoading 1.5s ease infinite;
+}
+
+.experiment-details-page__skeleton-header {
+    min-height: 160px;
+}
+
+.experiment-details-page__skeleton-content {
+    min-height: 250px;
+}
+
+@keyframes skeletonLoading {
+    from {
+        background-position: 100% 0;
+    }
+
+    to {
+        background-position: -100% 0;
+    }
+}
+
+/* Modals */
+
+.experiment-details-page__modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    overflow-y: auto;
+    background: rgba(15, 23, 42, 0.48);
+}
+
+.experiment-details-page__modal {
+    width: 100%;
+    max-width: 490px;
+    padding: 25px;
+    border: 1px solid #e8ecf3;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.17);
+}
+
+.experiment-details-page__modal-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.experiment-details-page__modal-heading h3,
+.experiment-details-page__delete-heading h3 {
+    margin: 0;
+    color: #263248;
+    font-size: 18px;
+}
+
+.experiment-details-page__modal-heading p {
+    margin: 8px 0 0;
+    color: #8994a6;
+    font-size: 11px;
+}
+
+.experiment-details-page__close-button {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    color: #8994a6;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+}
+
+.experiment-details-page__close-button:hover:not(:disabled) {
+    color: #344054;
+    background: #f2f4f8;
+}
+
+.experiment-details-page__close-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.experiment-details-page__form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.experiment-details-page__form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.experiment-details-page__form-field label {
+    color: #344054;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.experiment-details-page__form-field input,
+.experiment-details-page__form-field textarea,
+.experiment-details-page__form-field select {
+    width: 100%;
+    min-height: 43px;
+    padding: 11px 12px;
+    color: #263248;
+    font-size: 12px;
+    border: 1px solid #e1e6ef;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+}
+
+.experiment-details-page__form-field textarea {
+    min-height: 80px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.experiment-details-page__form-field .experiment-details-page__json-input {
+    min-height: 145px;
+    font-family: Consolas, Monaco, monospace;
+    line-height: 1.7;
+}
+
+.experiment-details-page__form-field input:focus,
+.experiment-details-page__form-field textarea:focus,
+.experiment-details-page__form-field select:focus {
+    border-color: #5684e8;
+    box-shadow: 0 0 0 3px rgba(71, 120, 232, 0.09);
+}
+
+.experiment-details-page__form-field>span {
+    color: #9aa4b3;
+    font-size: 10px;
+}
+
+.experiment-details-page__error-message {
+    margin: 0;
+    padding: 11px;
+    color: #b42318;
+    font-size: 11px;
+    line-height: 1.5;
+    border: 1px solid #fecdca;
+    border-radius: 8px;
+    background: #fef3f2;
+}
+
+.experiment-details-page__form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+/* Delete confirmation */
+
+.experiment-details-page__delete-icon {
+    display: grid;
+    place-items: center;
+    width: 45px;
+    height: 45px;
+    margin-bottom: 18px;
+    color: #d04444;
+    border-radius: 11px;
+    background: #fff0ef;
+}
+
+.experiment-details-page__delete-heading p {
+    margin: 9px 0 22px;
+    color: #8994a6;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .experiment-details-page__header {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 650px) {
+    .experiment-details-page {
+        gap: 18px;
+    }
+
+    .experiment-details-page__top-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .experiment-details-page__header {
+        padding: 19px;
+    }
+
+    .experiment-details-page__heading {
+        gap: 12px;
+    }
+
+    .experiment-details-page__icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .experiment-details-page__heading h2 {
+        font-size: 19px;
+    }
+
+    .experiment-details-page__metadata-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .experiment-details-page__parameters-panel {
+        padding: 16px;
+    }
+
+    .experiment-details-page__modal {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .experiment-details-page__skeleton-header,
+    .experiment-details-page__skeleton-content {
+        animation: none;
+    }
+}

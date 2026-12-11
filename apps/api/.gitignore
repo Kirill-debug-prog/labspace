@@ -1,0 +1,10 @@
+# Generated Prisma client
+/src/generated/prisma
+
+# Nest CLI cache
+/.nest/
+
+# Locally installed agent skills
+/.agents/skills/
+/.claude/skills/
+/.windsurf/skills/

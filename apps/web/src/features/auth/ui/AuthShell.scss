@@ -1,0 +1,142 @@
+.page {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(450px, 1.1fr);
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+.visual-panel {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 38px 48px;
+    overflow: hidden;
+    color: #ffffff;
+    background:
+        radial-gradient(circle at 80% 75%, rgba(73, 132, 235, 0.3), transparent 35%),
+        linear-gradient(145deg, #17243b, #101a2d);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    color: white;
+    font-size: 21px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #4778e8, #35b8c5);
+}
+
+.visual-content {
+    position: relative;
+    z-index: 1;
+    max-width: 570px;
+    margin: auto 0;
+}
+
+.eyebrow {
+    display: block;
+    margin-bottom: 22px;
+    color: #87a9f5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.visual-content h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(36px, 4vw, 58px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.visual-content p {
+    max-width: 390px;
+    margin-top: 25px;
+    color: #aab8cf;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.visual-footer {
+    color: #8190a8;
+    font-size: 11px;
+}
+
+.content-panel {
+    display: grid;
+    place-items: center;
+    padding: 48px 30px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 410px;
+}
+
+.mobile-brand {
+    display: none;
+}
+
+.heading {
+    margin-bottom: 32px;
+}
+
+.heading h2 {
+    margin: 0;
+    color: #1b2639;
+    font-size: 29px;
+    letter-spacing: -0.8px;
+}
+
+.heading p {
+    margin: 10px 0 0;
+    color: #8994a6;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.footer {
+    margin-top: 26px;
+    color: #8994a6;
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 850px) {
+    .page {
+        grid-template-columns: 1fr;
+    }
+
+    .visual-panel {
+        display: none;
+    }
+
+    .content-panel {
+        min-height: 100vh;
+        padding: 35px 22px;
+    }
+
+    .mobile-brand {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        margin-bottom: 45px;
+        color: #315eb9;
+        font-size: 19px;
+        font-weight: 700;
+    }
+}

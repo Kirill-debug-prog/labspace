@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: labspace-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-labspace}
+      POSTGRES_USER: ${POSTGRES_USER:-labspace}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-labspace_local_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - labspace_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-labspace} -d ${POSTGRES_DB:-labspace}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  labspace_postgres_data:
